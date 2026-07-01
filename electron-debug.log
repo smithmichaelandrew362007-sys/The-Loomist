@@ -1,0 +1,495 @@
+[2026-06-29T17:10:35.918Z] Electron script started
+[2026-06-29T17:10:35.921Z] Starting Express server...
+[2026-06-29T17:10:36.187Z] Express server started successfully
+[2026-06-29T17:10:36.190Z] Uncaught Exception: Cannot read properties of undefined (reading 'whenReady')
+Stack: TypeError: Cannot read properties of undefined (reading 'whenReady')
+    at Object.<anonymous> (C:\Users\ELCOT\.gemini\antigravity-ide\scratch\the-loomist\electron.js:149:5)
+    at Module._compile (node:internal/modules/cjs/loader:1804:14)
+    at Object..js (node:internal/modules/cjs/loader:1936:10)
+    at Module.load (node:internal/modules/cjs/loader:1525:32)
+    at Module._load (node:internal/modules/cjs/loader:1327:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47
+[2026-06-29T17:11:25.631Z] Electron script started
+[2026-06-29T17:11:25.639Z] Starting Express server...
+[2026-06-29T17:11:25.897Z] Express server started successfully
+[2026-06-29T17:11:26.076Z] Electron app ready
+[2026-06-29T17:11:26.079Z] Instantiating BrowserWindow...
+[2026-06-29T17:11:26.294Z] Loading URL: http://localhost:3000
+[2026-06-29T17:11:26.347Z] createWindow finished successfully
+[2026-06-29T17:11:29.181Z] webContents did-finish-load fired
+[2026-06-30T01:57:08.100Z] Electron script started
+[2026-06-30T01:57:08.103Z] Starting Express server...
+[2026-06-30T01:57:12.445Z] Express server started successfully
+[2026-06-30T01:57:12.770Z] Electron app ready
+[2026-06-30T01:57:12.773Z] Instantiating BrowserWindow...
+[2026-06-30T01:57:13.004Z] Loading URL: http://localhost:3000
+[2026-06-30T01:57:13.096Z] createWindow finished successfully
+[2026-06-30T01:57:15.554Z] webContents did-finish-load fired
+[2026-06-30T02:54:24.977Z] Electron script started
+[2026-06-30T02:54:24.982Z] Starting Express server...
+[2026-06-30T02:54:27.907Z] Express server started successfully
+[2026-06-30T02:54:28.068Z] Electron app ready
+[2026-06-30T02:54:28.072Z] Instantiating BrowserWindow...
+[2026-06-30T02:54:28.220Z] Loading URL: http://localhost:3987
+[2026-06-30T02:54:28.252Z] createWindow finished successfully
+[2026-06-30T02:54:28.901Z] webContents did-finish-load fired
+[2026-06-30T02:54:45.682Z] Electron script started
+[2026-06-30T02:54:45.685Z] Starting Express server...
+[2026-06-30T02:54:45.896Z] Express server started successfully
+[2026-06-30T02:54:45.958Z] Electron app ready
+[2026-06-30T02:54:45.961Z] Instantiating BrowserWindow...
+[2026-06-30T02:54:46.056Z] Loading URL: http://localhost:3987
+[2026-06-30T02:54:46.079Z] createWindow finished successfully
+[2026-06-30T02:54:46.392Z] webContents did-finish-load fired
+[2026-06-30T02:54:58.387Z] mainWindow closed event fired
+[2026-06-30T02:54:58.389Z] All windows closed
+[2026-06-30T02:54:58.390Z] Quitting Electron app
+[2026-06-30T02:55:25.378Z] Electron script started
+[2026-06-30T02:55:25.379Z] Starting Express server...
+[2026-06-30T02:55:25.540Z] Express server started successfully
+[2026-06-30T02:55:25.598Z] Electron app ready
+[2026-06-30T02:55:25.602Z] Instantiating BrowserWindow...
+[2026-06-30T02:55:25.688Z] Loading URL: http://localhost:3987
+[2026-06-30T02:55:25.707Z] createWindow finished successfully
+[2026-06-30T02:55:26.024Z] webContents did-finish-load fired
+[2026-06-30T02:55:32.707Z] mainWindow closed event fired
+[2026-06-30T02:55:32.708Z] All windows closed
+[2026-06-30T02:55:32.709Z] Quitting Electron app
+[2026-06-30T05:29:59.228Z] Electron script started
+[2026-06-30T05:29:59.230Z] Starting Express server...
+[2026-06-30T05:30:02.415Z] Express server started successfully
+[2026-06-30T05:30:02.519Z] Electron app ready
+[2026-06-30T05:30:02.521Z] Instantiating BrowserWindow...
+[2026-06-30T05:30:02.591Z] Loading URL: http://localhost:3987
+[2026-06-30T05:30:02.607Z] createWindow finished successfully
+[2026-06-30T05:30:03.485Z] webContents did-finish-load fired
+[2026-06-30T05:53:43.469Z] Electron script started
+[2026-06-30T05:53:43.471Z] Starting Express server...
+[2026-06-30T05:53:47.655Z] Express server started successfully
+[2026-06-30T05:53:47.829Z] Electron app ready
+[2026-06-30T05:53:47.831Z] Instantiating BrowserWindow...
+[2026-06-30T05:53:47.919Z] Loading URL: http://localhost:3987
+[2026-06-30T05:53:47.939Z] createWindow finished successfully
+[2026-06-30T05:53:51.371Z] webContents did-finish-load fired
+[2026-06-30T05:55:20.504Z] Electron script started
+[2026-06-30T05:55:20.505Z] Starting Express server...
+[2026-06-30T05:55:20.761Z] Express server started successfully
+[2026-06-30T05:55:20.812Z] Electron app ready
+[2026-06-30T05:55:20.815Z] Instantiating BrowserWindow...
+[2026-06-30T05:55:20.902Z] Loading URL: http://localhost:3987
+[2026-06-30T05:55:20.923Z] createWindow finished successfully
+[2026-06-30T05:55:23.172Z] webContents did-finish-load fired
+[2026-06-30T05:55:36.091Z] mainWindow closed event fired
+[2026-06-30T05:55:36.093Z] All windows closed
+[2026-06-30T05:55:36.094Z] Quitting Electron app
+[2026-06-30T05:55:40.252Z] mainWindow closed event fired
+[2026-06-30T05:55:40.254Z] All windows closed
+[2026-06-30T05:55:40.255Z] Quitting Electron app
+[2026-06-30T05:55:47.793Z] Electron script started
+[2026-06-30T05:55:47.794Z] Starting Express server...
+[2026-06-30T05:55:48.046Z] Express server started successfully
+[2026-06-30T05:55:48.104Z] Electron app ready
+[2026-06-30T05:55:48.108Z] Instantiating BrowserWindow...
+[2026-06-30T05:55:48.193Z] Loading URL: http://localhost:3987
+[2026-06-30T05:55:48.212Z] createWindow finished successfully
+[2026-06-30T05:55:48.707Z] webContents did-finish-load fired
+[2026-06-30T05:56:33.617Z] webContents did-finish-load fired
+[2026-06-30T05:59:23.128Z] webContents did-finish-load fired
+[2026-06-30T06:04:46.233Z] Electron script started
+[2026-06-30T06:04:46.235Z] Starting Express server...
+[2026-06-30T06:04:46.499Z] Express server started successfully
+[2026-06-30T06:04:46.562Z] Electron app ready
+[2026-06-30T06:04:46.564Z] Instantiating BrowserWindow...
+[2026-06-30T06:04:46.629Z] Loading URL: http://localhost:3987
+[2026-06-30T06:04:46.656Z] createWindow finished successfully
+[2026-06-30T06:05:09.689Z] webContents did-finish-load fired
+[2026-06-30T06:09:54.231Z] Electron script started
+[2026-06-30T06:09:54.232Z] Starting Express server...
+[2026-06-30T06:09:54.452Z] Express server started successfully
+[2026-06-30T06:09:54.538Z] Electron app ready
+[2026-06-30T06:09:54.541Z] Instantiating BrowserWindow...
+[2026-06-30T06:09:54.630Z] Loading URL: http://localhost:3987
+[2026-06-30T06:09:54.649Z] createWindow finished successfully
+[2026-06-30T06:10:04.058Z] mainWindow closed event fired
+[2026-06-30T06:10:04.060Z] All windows closed
+[2026-06-30T06:10:04.061Z] Quitting Electron app
+[2026-06-30T06:10:07.074Z] webContents did-finish-load fired
+[2026-06-30T06:14:41.568Z] mainWindow closed event fired
+[2026-06-30T06:14:41.571Z] All windows closed
+[2026-06-30T06:14:41.573Z] Quitting Electron app
+[2026-06-30T06:20:45.403Z] Electron script started
+[2026-06-30T06:20:45.404Z] Starting Express server...
+[2026-06-30T06:20:45.556Z] Express server started successfully
+[2026-06-30T06:20:45.612Z] Electron app ready
+[2026-06-30T06:20:45.614Z] Instantiating BrowserWindow...
+[2026-06-30T06:20:45.663Z] Loading URL: http://localhost:3987
+[2026-06-30T06:20:45.691Z] createWindow finished successfully
+[2026-06-30T06:20:46.178Z] webContents did-finish-load fired
+[2026-06-30T06:24:04.510Z] Electron script started
+[2026-06-30T06:24:04.511Z] Starting Express server...
+[2026-06-30T06:24:04.678Z] Express server started successfully
+[2026-06-30T06:24:04.734Z] Electron app ready
+[2026-06-30T06:24:04.737Z] Instantiating BrowserWindow...
+[2026-06-30T06:24:04.815Z] Loading URL: http://localhost:3987
+[2026-06-30T06:24:04.835Z] createWindow finished successfully
+[2026-06-30T06:24:10.581Z] webContents did-finish-load fired
+[2026-06-30T06:32:22.263Z] webContents did-finish-load fired
+[2026-06-30T06:32:45.318Z] webContents did-finish-load fired
+[2026-06-30T06:34:15.800Z] mainWindow closed event fired
+[2026-06-30T06:34:15.802Z] All windows closed
+[2026-06-30T06:34:15.805Z] Quitting Electron app
+[2026-06-30T07:14:54.486Z] Electron script started
+[2026-06-30T07:14:54.489Z] Starting Express server...
+[2026-06-30T07:14:54.731Z] Express server started successfully
+[2026-06-30T07:14:54.820Z] Electron app ready
+[2026-06-30T07:14:54.823Z] Instantiating BrowserWindow...
+[2026-06-30T07:14:54.956Z] Loading URL: http://localhost:3987
+[2026-06-30T07:14:54.994Z] createWindow finished successfully
+[2026-06-30T07:14:55.323Z] webContents did-finish-load fired
+[2026-06-30T07:23:09.078Z] Electron script started
+[2026-06-30T07:23:09.079Z] Starting Express server...
+[2026-06-30T07:23:09.246Z] Express server started successfully
+[2026-06-30T07:23:09.310Z] Electron app ready
+[2026-06-30T07:23:09.313Z] Instantiating BrowserWindow...
+[2026-06-30T07:23:09.404Z] Loading URL: http://localhost:3987
+[2026-06-30T07:23:09.426Z] createWindow finished successfully
+[2026-06-30T07:23:12.244Z] webContents did-finish-load fired
+[2026-06-30T07:24:13.961Z] mainWindow closed event fired
+[2026-06-30T07:24:13.962Z] All windows closed
+[2026-06-30T07:24:13.967Z] Quitting Electron app
+[2026-06-30T07:24:37.742Z] Electron script started
+[2026-06-30T07:24:37.743Z] Starting Express server...
+[2026-06-30T07:24:38.015Z] Express server started successfully
+[2026-06-30T07:24:38.078Z] Electron app ready
+[2026-06-30T07:24:38.083Z] Instantiating BrowserWindow...
+[2026-06-30T07:24:38.176Z] Loading URL: http://localhost:3987
+[2026-06-30T07:24:38.198Z] createWindow finished successfully
+[2026-06-30T07:24:40.438Z] webContents did-finish-load fired
+[2026-06-30T07:26:11.196Z] webContents did-finish-load fired
+[2026-06-30T07:37:32.341Z] mainWindow closed event fired
+[2026-06-30T07:37:32.352Z] All windows closed
+[2026-06-30T07:37:32.353Z] Quitting Electron app
+[2026-06-30T07:39:11.262Z] Electron script started
+[2026-06-30T07:39:11.264Z] Starting Express server...
+[2026-06-30T07:39:11.511Z] Express server started successfully
+[2026-06-30T07:39:11.574Z] Electron app ready
+[2026-06-30T07:39:11.577Z] Instantiating BrowserWindow...
+[2026-06-30T07:39:11.705Z] Loading URL: http://localhost:3987
+[2026-06-30T07:39:11.730Z] createWindow finished successfully
+[2026-06-30T07:39:31.405Z] webContents did-finish-load fired
+[2026-06-30T07:40:09.469Z] webContents did-finish-load fired
+[2026-06-30T07:41:10.732Z] webContents did-fail-load: -3 - 
+[2026-06-30T07:41:20.984Z] webContents did-finish-load fired
+[2026-06-30T09:55:24.598Z] Electron script started
+[2026-06-30T09:55:24.602Z] Starting Express server...
+[2026-06-30T09:55:28.074Z] Express server started successfully
+[2026-06-30T09:55:28.194Z] Electron app ready
+[2026-06-30T09:55:28.196Z] Instantiating BrowserWindow...
+[2026-06-30T09:55:28.319Z] Loading URL: http://localhost:3987
+[2026-06-30T09:55:28.346Z] createWindow finished successfully
+[2026-06-30T09:55:28.831Z] webContents did-finish-load fired
+[2026-06-30T09:56:10.496Z] mainWindow closed event fired
+[2026-06-30T09:56:10.498Z] All windows closed
+[2026-06-30T09:56:10.500Z] Quitting Electron app
+[2026-06-30T09:56:15.726Z] Electron script started
+[2026-06-30T09:56:15.727Z] Starting Express server...
+[2026-06-30T09:56:15.859Z] Express server started successfully
+[2026-06-30T09:56:15.900Z] Electron app ready
+[2026-06-30T09:56:15.903Z] Instantiating BrowserWindow...
+[2026-06-30T09:56:15.968Z] Loading URL: http://localhost:3987
+[2026-06-30T09:56:15.987Z] createWindow finished successfully
+[2026-06-30T09:56:16.406Z] webContents did-finish-load fired
+[2026-06-30T09:58:41.837Z] webContents did-finish-load fired
+[2026-06-30T10:15:01.253Z] Electron script started
+[2026-06-30T10:15:01.255Z] Starting Express server...
+[2026-06-30T10:15:04.731Z] Express server started successfully
+[2026-06-30T10:15:04.821Z] Electron app ready
+[2026-06-30T10:15:04.823Z] Instantiating BrowserWindow...
+[2026-06-30T10:15:04.904Z] Loading URL: http://localhost:3987
+[2026-06-30T10:15:04.921Z] createWindow finished successfully
+[2026-06-30T10:15:06.786Z] webContents did-finish-load fired
+[2026-06-30T10:15:14.888Z] webContents did-finish-load fired
+[2026-06-30T10:20:24.032Z] mainWindow closed event fired
+[2026-06-30T10:20:24.033Z] All windows closed
+[2026-06-30T10:20:24.034Z] Quitting Electron app
+[2026-06-30T10:27:51.914Z] Electron script started
+[2026-06-30T10:27:51.915Z] Starting Express server...
+[2026-06-30T10:27:52.067Z] Express server started successfully
+[2026-06-30T10:27:52.111Z] Electron app ready
+[2026-06-30T10:27:52.114Z] Instantiating BrowserWindow...
+[2026-06-30T10:27:52.193Z] Loading URL: http://localhost:3987
+[2026-06-30T10:27:52.212Z] createWindow finished successfully
+[2026-06-30T10:27:52.766Z] webContents did-finish-load fired
+[2026-06-30T10:28:38.640Z] webContents did-finish-load fired
+[2026-06-30T10:33:38.333Z] Electron script started
+[2026-06-30T10:33:38.334Z] Starting Express server...
+[2026-06-30T10:33:38.478Z] Express server started successfully
+[2026-06-30T10:33:38.527Z] Electron app ready
+[2026-06-30T10:33:38.530Z] Instantiating BrowserWindow...
+[2026-06-30T10:33:38.615Z] Loading URL: http://localhost:3987
+[2026-06-30T10:33:38.636Z] createWindow finished successfully
+[2026-06-30T10:33:39.104Z] webContents did-finish-load fired
+[2026-06-30T10:33:44.253Z] webContents did-finish-load fired
+[2026-06-30T10:34:57.858Z] webContents did-finish-load fired
+[2026-06-30T10:36:49.698Z] webContents did-finish-load fired
+[2026-06-30T10:48:43.045Z] mainWindow closed event fired
+[2026-06-30T10:48:43.058Z] All windows closed
+[2026-06-30T10:48:43.060Z] Quitting Electron app
+[2026-06-30T11:10:42.964Z] Electron script started
+[2026-06-30T11:10:42.966Z] Starting Express server...
+[2026-06-30T11:10:43.145Z] Express server started successfully
+[2026-06-30T11:10:43.210Z] Electron app ready
+[2026-06-30T11:10:43.212Z] Instantiating BrowserWindow...
+[2026-06-30T11:10:43.342Z] Loading URL: http://localhost:3987
+[2026-06-30T11:10:43.368Z] createWindow finished successfully
+[2026-06-30T11:10:43.629Z] webContents did-finish-load fired
+[2026-06-30T11:13:52.822Z] Electron script started
+[2026-06-30T11:13:52.823Z] Starting Express server...
+[2026-06-30T11:13:53.007Z] Express server started successfully
+[2026-06-30T11:13:53.068Z] Electron app ready
+[2026-06-30T11:13:53.070Z] Instantiating BrowserWindow...
+[2026-06-30T11:13:53.146Z] Loading URL: http://localhost:3987
+[2026-06-30T11:13:53.170Z] createWindow finished successfully
+[2026-06-30T11:13:54.995Z] webContents did-finish-load fired
+[2026-06-30T13:28:20.640Z] Electron script started
+[2026-06-30T13:28:20.643Z] Starting Express server...
+[2026-06-30T13:28:23.930Z] Express server started successfully
+[2026-06-30T13:28:24.066Z] Electron app ready
+[2026-06-30T13:28:24.069Z] Instantiating BrowserWindow...
+[2026-06-30T13:28:24.240Z] Loading URL: http://localhost:3987
+[2026-06-30T13:28:24.270Z] createWindow finished successfully
+[2026-06-30T13:28:24.794Z] webContents did-finish-load fired
+[2026-06-30T15:55:50.567Z] Electron script started
+[2026-06-30T15:55:50.568Z] Starting Express server...
+[2026-06-30T15:55:53.982Z] Express server started successfully
+[2026-06-30T15:55:54.214Z] Electron app ready
+[2026-06-30T15:55:54.218Z] Instantiating BrowserWindow...
+[2026-06-30T15:55:54.313Z] Loading URL: http://localhost:3987
+[2026-06-30T15:55:54.335Z] createWindow finished successfully
+[2026-06-30T15:55:54.679Z] webContents did-finish-load fired
+[2026-06-30T16:07:14.284Z] mainWindow closed event fired
+[2026-06-30T16:07:14.285Z] All windows closed
+[2026-06-30T16:07:14.287Z] Quitting Electron app
+[2026-06-30T16:13:52.454Z] Electron script started
+[2026-06-30T16:13:52.455Z] Starting Express server...
+[2026-06-30T16:13:52.626Z] Express server started successfully
+[2026-06-30T16:13:52.685Z] Electron app ready
+[2026-06-30T16:13:52.688Z] Instantiating BrowserWindow...
+[2026-06-30T16:13:52.748Z] Loading URL: http://localhost:3987
+[2026-06-30T16:13:52.784Z] createWindow finished successfully
+[2026-06-30T16:13:53.174Z] webContents did-finish-load fired
+[2026-06-30T16:23:12.055Z] mainWindow closed event fired
+[2026-06-30T16:23:12.058Z] All windows closed
+[2026-06-30T16:23:12.059Z] Quitting Electron app
+[2026-06-30T16:32:13.973Z] Electron script started
+[2026-06-30T16:32:13.974Z] Starting Express server...
+[2026-06-30T16:32:14.212Z] Express server started successfully
+[2026-06-30T16:32:14.277Z] Electron app ready
+[2026-06-30T16:32:14.280Z] Instantiating BrowserWindow...
+[2026-06-30T16:32:14.370Z] Loading URL: http://localhost:3987
+[2026-06-30T16:32:14.391Z] createWindow finished successfully
+[2026-06-30T16:32:14.666Z] webContents did-finish-load fired
+[2026-06-30T16:32:54.153Z] webContents did-finish-load fired
+[2026-06-30T16:36:26.195Z] Electron script started
+[2026-06-30T16:36:26.195Z] Starting Express server...
+[2026-06-30T16:36:26.450Z] Express server started successfully
+[2026-06-30T16:36:26.512Z] Electron app ready
+[2026-06-30T16:36:26.515Z] Instantiating BrowserWindow...
+[2026-06-30T16:36:26.607Z] Loading URL: http://localhost:3987
+[2026-06-30T16:36:26.625Z] createWindow finished successfully
+[2026-06-30T16:36:28.534Z] webContents did-finish-load fired
+[2026-06-30T16:40:29.406Z] webContents did-finish-load fired
+[2026-06-30T16:46:51.936Z] Electron script started
+[2026-06-30T16:46:51.938Z] Starting Express server...
+[2026-06-30T16:46:52.238Z] Express server started successfully
+[2026-06-30T16:46:52.313Z] Electron app ready
+[2026-06-30T16:46:52.316Z] Instantiating BrowserWindow...
+[2026-06-30T16:46:52.409Z] Loading URL: http://localhost:3987
+[2026-06-30T16:46:52.430Z] createWindow finished successfully
+[2026-06-30T16:46:54.230Z] webContents did-finish-load fired
+[2026-06-30T16:47:09.667Z] webContents did-finish-load fired
+[2026-06-30T16:48:56.057Z] mainWindow closed event fired
+[2026-06-30T16:48:56.060Z] All windows closed
+[2026-06-30T16:48:56.063Z] Quitting Electron app
+[2026-06-30T16:55:02.698Z] Electron script started
+[2026-06-30T16:55:02.700Z] Starting Express server...
+[2026-06-30T16:55:02.948Z] Express server started successfully
+[2026-06-30T16:55:03.018Z] Electron app ready
+[2026-06-30T16:55:03.021Z] Instantiating BrowserWindow...
+[2026-06-30T16:55:03.135Z] Loading URL: http://localhost:3987
+[2026-06-30T16:55:03.157Z] createWindow finished successfully
+[2026-06-30T16:55:03.457Z] webContents did-finish-load fired
+[2026-06-30T16:55:14.481Z] webContents did-finish-load fired
+[2026-06-30T16:56:31.935Z] webContents did-finish-load fired
+[2026-06-30T16:57:18.881Z] webContents did-finish-load fired
+[2026-06-30T17:01:06.027Z] mainWindow closed event fired
+[2026-06-30T17:01:06.028Z] All windows closed
+[2026-06-30T17:01:06.029Z] Quitting Electron app
+[2026-07-01T02:07:34.292Z] Electron script started
+[2026-07-01T02:07:34.295Z] Starting Express server...
+[2026-07-01T02:07:34.555Z] Express server started successfully
+[2026-07-01T02:07:34.622Z] Electron app ready
+[2026-07-01T02:07:34.624Z] Instantiating BrowserWindow...
+[2026-07-01T02:07:34.722Z] Loading URL: http://localhost:3987
+[2026-07-01T02:07:34.737Z] createWindow finished successfully
+[2026-07-01T02:07:35.033Z] webContents did-finish-load fired
+[2026-07-01T02:25:13.436Z] Electron script started
+[2026-07-01T02:25:13.437Z] Starting Express server...
+[2026-07-01T02:25:16.423Z] Express server started successfully
+[2026-07-01T02:25:16.549Z] Electron app ready
+[2026-07-01T02:25:16.552Z] Instantiating BrowserWindow...
+[2026-07-01T02:25:16.661Z] Loading URL: http://localhost:3987
+[2026-07-01T02:25:16.684Z] createWindow finished successfully
+[2026-07-01T02:25:17.117Z] webContents did-finish-load fired
+[2026-07-01T02:31:49.093Z] Electron script started
+[2026-07-01T02:31:49.094Z] Starting Express server...
+[2026-07-01T02:31:49.347Z] Express server started successfully
+[2026-07-01T02:31:49.394Z] Electron app ready
+[2026-07-01T02:31:49.397Z] Instantiating BrowserWindow...
+[2026-07-01T02:31:49.485Z] Loading URL: http://localhost:3987
+[2026-07-01T02:31:49.503Z] createWindow finished successfully
+[2026-07-01T02:31:50.167Z] webContents did-finish-load fired
+[2026-07-01T02:41:20.227Z] Electron script started
+[2026-07-01T02:41:20.228Z] Starting Express server...
+[2026-07-01T02:41:20.508Z] Express server started successfully
+[2026-07-01T02:41:20.558Z] Electron app ready
+[2026-07-01T02:41:20.561Z] Instantiating BrowserWindow...
+[2026-07-01T02:41:20.676Z] Loading URL: http://localhost:3987
+[2026-07-01T02:41:20.695Z] createWindow finished successfully
+[2026-07-01T02:41:21.304Z] webContents did-finish-load fired
+[2026-07-01T02:43:46.994Z] mainWindow closed event fired
+[2026-07-01T02:43:46.996Z] All windows closed
+[2026-07-01T02:43:46.997Z] Quitting Electron app
+[2026-07-01T02:44:20.583Z] Electron script started
+[2026-07-01T02:44:20.584Z] Starting Express server...
+[2026-07-01T02:44:20.819Z] Express server started successfully
+[2026-07-01T02:44:20.869Z] Electron app ready
+[2026-07-01T02:44:20.872Z] Instantiating BrowserWindow...
+[2026-07-01T02:44:20.974Z] Loading URL: http://localhost:3987
+[2026-07-01T02:44:20.998Z] createWindow finished successfully
+[2026-07-01T02:44:21.768Z] webContents did-finish-load fired
+[2026-07-01T02:46:27.430Z] mainWindow closed event fired
+[2026-07-01T02:46:27.431Z] All windows closed
+[2026-07-01T02:46:27.431Z] Quitting Electron app
+[2026-07-01T02:46:39.942Z] Electron script started
+[2026-07-01T02:46:39.943Z] Starting Express server...
+[2026-07-01T02:46:40.180Z] Express server started successfully
+[2026-07-01T02:46:40.228Z] Electron app ready
+[2026-07-01T02:46:40.231Z] Instantiating BrowserWindow...
+[2026-07-01T02:46:40.322Z] Loading URL: http://localhost:3987
+[2026-07-01T02:46:40.343Z] createWindow finished successfully
+[2026-07-01T02:46:41.074Z] webContents did-finish-load fired
+[2026-07-01T02:48:52.646Z] Electron script started
+[2026-07-01T02:48:52.647Z] Starting Express server...
+[2026-07-01T02:48:52.881Z] Express server started successfully
+[2026-07-01T02:48:52.930Z] Electron app ready
+[2026-07-01T02:48:52.933Z] Instantiating BrowserWindow...
+[2026-07-01T02:48:53.006Z] Loading URL: http://localhost:3987
+[2026-07-01T02:48:53.031Z] createWindow finished successfully
+[2026-07-01T02:48:53.601Z] webContents did-finish-load fired
+[2026-07-01T02:51:52.243Z] mainWindow closed event fired
+[2026-07-01T02:51:52.245Z] All windows closed
+[2026-07-01T02:51:52.245Z] Quitting Electron app
+[2026-07-01T02:51:59.592Z] Electron script started
+[2026-07-01T02:51:59.593Z] Starting Express server...
+[2026-07-01T02:51:59.814Z] Express server started successfully
+[2026-07-01T02:51:59.861Z] Electron app ready
+[2026-07-01T02:51:59.863Z] Instantiating BrowserWindow...
+[2026-07-01T02:51:59.949Z] Loading URL: http://localhost:3987
+[2026-07-01T02:51:59.968Z] createWindow finished successfully
+[2026-07-01T02:52:00.621Z] webContents did-finish-load fired
+[2026-07-01T02:52:53.562Z] mainWindow closed event fired
+[2026-07-01T02:52:53.563Z] All windows closed
+[2026-07-01T02:52:53.563Z] Quitting Electron app
+[2026-07-01T04:17:13.510Z] Electron script started
+[2026-07-01T04:17:13.511Z] Starting Express server...
+[2026-07-01T04:17:13.747Z] Express server started successfully
+[2026-07-01T04:17:13.788Z] Electron app ready
+[2026-07-01T04:17:13.790Z] Instantiating BrowserWindow...
+[2026-07-01T04:17:13.856Z] Loading URL: http://localhost:3987
+[2026-07-01T04:17:13.874Z] createWindow finished successfully
+[2026-07-01T04:17:14.552Z] webContents did-finish-load fired
+[2026-07-01T04:21:19.838Z] Electron script started
+[2026-07-01T04:21:19.840Z] Starting Express server...
+[2026-07-01T04:21:20.046Z] Express server started successfully
+[2026-07-01T04:21:20.089Z] Electron app ready
+[2026-07-01T04:21:20.091Z] Instantiating BrowserWindow...
+[2026-07-01T04:21:20.168Z] Loading URL: http://localhost:3987
+[2026-07-01T04:21:20.187Z] createWindow finished successfully
+[2026-07-01T04:21:20.389Z] webContents did-finish-load fired
+[2026-07-01T04:25:51.280Z] Electron script started
+[2026-07-01T04:25:51.281Z] Starting Express server...
+[2026-07-01T04:25:51.485Z] Express server started successfully
+[2026-07-01T04:25:51.527Z] Electron app ready
+[2026-07-01T04:25:51.529Z] Instantiating BrowserWindow...
+[2026-07-01T04:25:51.607Z] Loading URL: http://localhost:3987
+[2026-07-01T04:25:51.629Z] createWindow finished successfully
+[2026-07-01T04:25:52.019Z] webContents did-finish-load fired
+[2026-07-01T04:26:31.869Z] webContents did-finish-load fired
+[2026-07-01T04:34:15.143Z] Electron script started
+[2026-07-01T04:34:15.145Z] Starting Express server...
+[2026-07-01T04:34:15.371Z] Express server started successfully
+[2026-07-01T04:34:15.413Z] Electron app ready
+[2026-07-01T04:34:15.415Z] Instantiating BrowserWindow...
+[2026-07-01T04:34:15.484Z] Loading URL: http://localhost:3987
+[2026-07-01T04:34:15.499Z] createWindow finished successfully
+[2026-07-01T04:34:15.701Z] webContents did-finish-load fired
+[2026-07-01T04:43:09.227Z] Electron script started
+[2026-07-01T04:43:09.228Z] Starting Express server...
+[2026-07-01T04:43:09.419Z] Express server started successfully
+[2026-07-01T04:43:09.471Z] Electron app ready
+[2026-07-01T04:43:09.475Z] Instantiating BrowserWindow...
+[2026-07-01T04:43:09.538Z] Loading URL: http://localhost:3987
+[2026-07-01T04:43:09.554Z] createWindow finished successfully
+[2026-07-01T04:43:09.988Z] webContents did-finish-load fired
+[2026-07-01T04:43:57.813Z] webContents did-finish-load fired
+[2026-07-01T05:35:24.092Z] Electron script started
+[2026-07-01T05:35:24.094Z] Starting Express server...
+[2026-07-01T05:35:24.308Z] Express server started successfully
+[2026-07-01T05:35:24.353Z] Electron app ready
+[2026-07-01T05:35:24.356Z] Instantiating BrowserWindow...
+[2026-07-01T05:35:24.433Z] Loading URL: http://localhost:3987
+[2026-07-01T05:35:24.452Z] createWindow finished successfully
+[2026-07-01T05:35:24.925Z] webContents did-finish-load fired
+[2026-07-01T05:40:01.707Z] webContents did-finish-load fired
+[2026-07-01T06:32:32.370Z] Electron script started
+[2026-07-01T06:32:32.372Z] Starting Express server...
+[2026-07-01T06:32:32.630Z] Express server started successfully
+[2026-07-01T06:32:32.674Z] Electron app ready
+[2026-07-01T06:32:32.677Z] Instantiating BrowserWindow...
+[2026-07-01T06:32:32.758Z] Loading URL: http://localhost:3987
+[2026-07-01T06:32:32.778Z] createWindow finished successfully
+[2026-07-01T06:32:33.118Z] webContents did-finish-load fired
+[2026-07-01T06:36:35.339Z] mainWindow closed event fired
+[2026-07-01T06:36:35.341Z] All windows closed
+[2026-07-01T06:36:35.342Z] Quitting Electron app
+[2026-07-01T08:44:54.215Z] Electron script started
+[2026-07-01T08:44:54.217Z] Starting Express server...
+[2026-07-01T08:44:54.477Z] Express server started successfully
+[2026-07-01T08:44:54.534Z] Electron app ready
+[2026-07-01T08:44:54.537Z] Instantiating BrowserWindow...
+[2026-07-01T08:44:54.621Z] Loading URL: http://localhost:3987
+[2026-07-01T08:44:54.648Z] createWindow finished successfully
+[2026-07-01T08:44:54.914Z] webContents did-finish-load fired
+[2026-07-01T08:45:46.871Z] webContents did-finish-load fired
+[2026-07-01T08:45:54.294Z] webContents did-finish-load fired
+[2026-07-01T08:45:59.422Z] webContents did-finish-load fired
+[2026-07-01T08:52:33.128Z] Electron script started
+[2026-07-01T08:52:33.129Z] Starting Express server...
+[2026-07-01T08:52:33.387Z] Express server started successfully
+[2026-07-01T08:52:33.433Z] Electron app ready
+[2026-07-01T08:52:33.436Z] Instantiating BrowserWindow...
+[2026-07-01T08:52:33.508Z] Loading URL: http://localhost:3987
+[2026-07-01T08:52:33.527Z] createWindow finished successfully
+[2026-07-01T08:52:33.733Z] webContents did-finish-load fired
+[2026-07-01T08:55:25.503Z] Electron script started
+[2026-07-01T08:55:25.504Z] Starting Express server...
+[2026-07-01T08:55:25.733Z] Express server started successfully
+[2026-07-01T08:55:25.781Z] Electron app ready
+[2026-07-01T08:55:25.783Z] Instantiating BrowserWindow...
+[2026-07-01T08:55:25.881Z] Loading URL: http://localhost:3987
+[2026-07-01T08:55:25.899Z] createWindow finished successfully
+[2026-07-01T08:55:26.364Z] webContents did-finish-load fired
